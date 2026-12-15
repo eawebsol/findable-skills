@@ -1,0 +1,12 @@
+# Business Profile checklist (check current options in the product; names change)
+- Verified and owned by the client; more than one manager recorded
+- Business name exactly as on the signage, no keywords added
+- Primary category is the most specific true one; additional categories only for real services
+- Address and map pin correct; service area only if it fits the business type
+- Phone: one main number, same as the website; website link goes to the most useful page
+- Hours: regular and special days; evening or split hours entered accurately
+- Services or products listed with honest descriptions
+- Photos: real, recent (entrance, inside, team with consent, signage)
+- Appointment link works on a phone
+- Q&A and posts: factual, current; remove outdated offers
+- Reviews answered; spam or conflict-of-interest reviews reported

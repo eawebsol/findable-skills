@@ -1,0 +1,17 @@
+{
+  "clinic": {
+    "name": "Sample Family Polyclinic",
+    "url": "https://clinic.example",
+    "telephone": "+91-9000000000",
+    "address": {"streetAddress": "1-2-3 Main Road", "addressLocality": "Hyderabad", "addressRegion": "Telangana", "postalCode": "500001", "addressCountry": "IN"},
+    "geo": [17.38, 78.48],
+    "specialties": ["Pediatric", "Gynecologic"],
+    "hours": [{"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "opens": "17:00", "closes": "21:30"}],
+    "sameAs": ["https://www.instagram.com/sample"]
+  },
+  "doctors": [
+    {"name": "Dr. Example One", "specialty": "Pediatric", "qualifications": "MBBS, DNB Pediatrics",
+     "hours": [{"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "opens": "17:30", "closes": "21:30"}, {"days": ["Sat"], "opens": "19:30", "closes": "21:30"}]}
+  ],
+  "extras": [{"type": "DiagnosticLab", "name": "Sample Lab", "hours": [{"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "opens": "08:00", "closes": "21:00"}]}]
+}

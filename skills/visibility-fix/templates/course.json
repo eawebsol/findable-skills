@@ -1,0 +1,7 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Course name",
+  "description": "What a learner can do after the course, as stated on the page.",
+  "provider": {"@type": "EducationalOrganization", "name": "Institute name", "url": "https://example.com/"}
+}
